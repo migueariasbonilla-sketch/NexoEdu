@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>NexoEdu - PQRSDF</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: #003366;
+      color: white;
+    }
+
+    header img {
+      width: 140px;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      margin: 10px 0;
+      font-size: 32px;
+    }
+
+    header p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 950px;
+      margin: 30px auto;
+    }
+
+    .accordion {
+      background: white;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      overflow: hidden;
+    }
+
+    .accordion button {
+      width: 100%;
+      padding: 18px;
+      text-align: left;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      outline: none;
+      background: #0059b3;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .accordion button:hover {
+      background: #0073e6;
+    }
+
+    .accordion-content {
+      display: none;
+      padding: 18px;
+      background: #f9f9f9;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .accordion-content ul {
+      padding-left: 20px;
+    }
+
+    footer {
+      text-align: center;
+      background: #003366;
+      color: white;
+      padding: 15px;
+      margin-top: 50px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo-container">
+    <img src="logo.png" alt="NexoEdu" style="width: 250px; height: auto;">
+  </div>
+  <div class="text-container">
+    <h1>NexoEdu - PQRSDF</h1>
+    <p>Gestión eficiente de Peticiones, Quejas, Reclamos, Sugerencias, Denuncias y Felicitaciones.</p>
+  </div>
+</header>
+<!-- Sección Sobre Nosotros con pestaña desplegable -->
+<section style="padding: 20px; text-align: center;">
+  <button onclick="toggleDescripcion()" 
+          style="background-color:#003366; color:white; border:none; padding:12px 24px; 
+                 border-radius:8px; font-size:18px; cursor:pointer;">
+    Sobre Nosotros
+  </button>
+
+  <div id="descripcion" style="display:none; margin-top:20px; background:#f5f7fa; 
+                               padding:20px; border-radius:10px; max-width:900px; 
+                               margin-left:auto; margin-right:auto; text-align:justify;">
+    <p style="font-size:18px; line-height:1.6; color:#333;">
+      Nuestra empresa está especializada en la gestión integral de PQRSDF 
+      (Peticiones, Quejas, Reclamos, Sugerencias, Denuncias y Felicitaciones), 
+      ofreciendo soluciones tecnológicas y humanas para mejorar la comunicación entre usuarios y organizaciones. 
+      A través de canales digitales eficientes y una atención personalizada, 
+      buscamos garantizar respuestas oportunas, fortalecer la confianza del cliente o ciudadano 
+      y promover la mejora continua de los servicios prestados por nuestros clientes. 
+      Nos enfocamos en la transparencia, la trazabilidad y la calidad como pilares fundamentales de nuestra operación.
+    </p>
+  </div>
+</section>
+
+<script>
+function toggleDescripcion() {
+  var x = document.getElementById("descripcion");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
+  <div class="container">
+    <!-- Visión -->
+    <div class="accordion">
+      <button onclick="toggleAccordion(this)">Visión</button>
+      <div class="accordion-content">
+        <p>
+          Ser la empresa líder de la región en la prestación de servicios de PQRSDF, reconocida por nuestra excelencia 
+          en la atención al cliente, nuestra capacidad para resolver problemas de manera eficiente y nuestro compromiso 
+          con la mejora continua. Buscamos ser un modelo de referencia en la industria, brindando soluciones innovadoras 
+          y personalizadas que superen las expectativas de nuestros clientes y contribuyan al crecimiento y desarrollo 
+          de nuestra comunidad.
+        </p>
+      </div>
+    </div>
+
+    <!-- Misión -->
+    <div class="accordion">
+      <button onclick="toggleAccordion(this)">Misión</button>
+      <div class="accordion-content">
+        <p>
+          Brindar soluciones eficientes y transparentes en la gestión de peticiones, quejas, reclamos, sugerencias, 
+          denuncias y felicitaciones, garantizando la satisfacción del usuario y promoviendo la mejora continua de los 
+          procesos institucionales a través de una atención oportuna, ética y centrada en el respeto y la calidad del servicio.
+        </p>
+      </div>
+    </div>
+
+    <!-- Valores -->
+    <div class="accordion">
+      <button onclick="toggleAccordion(this)">Valores</button>
+      <div class="accordion-content">
+        <ul>
+          <li><b>Transparencia:</b> Actuar con claridad, honestidad y apertura en todos los procesos y respuestas.</li>
+          <li><b>Responsabilidad:</b> Cumplir con los compromisos adquiridos, asumiendo con seriedad cada solicitud.</li>
+          <li><b>Respeto:</b> Valorar la dignidad de cada persona, escuchando y gestionando solicitudes con cortesía.</li>
+          <li><b>Compromiso con el servicio:</b> Atender con vocación y dedicación cada caso, buscando la satisfacción del usuario.</li>
+          <li><b>Ética:</b> Mantener un comportamiento íntegro, honesto y profesional en cada acción.</li>
+          <li><b>Equidad:</b> Tratar todas las solicitudes de forma justa e imparcial, sin discriminación.</li>
+          <li><b>Mejora continua:</b> Evaluar constantemente los procesos y servicios para optimizar la atención.</li>
+          <li><b>Confidencialidad:</b> Proteger la información personal y sensible de los usuarios durante la gestión.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 - NexoEdu PQRSDF | Todos los derechos reservados
+  </footer>
+
+  <script>
+    function toggleAccordion(button) {
+      const content = button.nextElementSibling;
+      const isOpen = content.style.display === "block";
+      
+      // Cierra todos
+      document.querySelectorAll(".accordion-content").forEach(c => c.style.display = "none");
+      
+      // Abre el que corresponda
+      if (!isOpen) {
+        content.style.display = "block";
+      }
+    }
+  </script>
+  
+</body>
+</html>
